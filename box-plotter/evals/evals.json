@@ -1,0 +1,26 @@
+{
+  "skill_name": "box-plotter",
+  "evals": [
+    {
+      "id": 0,
+      "name": "basic-boxplot",
+      "prompt": "我有三组实验数据：对照组 [23, 25, 21, 24, 27, 22, 26, 28, 20, 29]、处理A组 [32, 35, 30, 33, 38, 31, 34, 36, 37, 39]、处理B组 [45, 42, 48, 44, 47, 41, 46, 43, 49, 40]。帮我画个箱线图对比一下，标题叫'不同处理组的效果对比'，y轴标'测量值'。",
+      "expected_output": "生成包含 box_plotter() 函数的 Python 代码，能画出三组数据的箱线图",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "grouped-log",
+      "prompt": "我有一个基因表达数据集，df 是我用 pandas 读的 DataFrame，列有 'gene'（基因名）、'expression'（表达量）、'condition'（Ctrl/KO）、'cell_type'（TypeA/TypeB）。我的表达量是经过 log 转化的，想画出分 cell_type、分 condition 的箱线图，y 轴用 log 尺度。帮我写代码。",
+      "expected_output": "生成包含 box_plotter() 函数的 Python 代码，实现分组箱线图 + 对数坐标",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "customized",
+      "prompt": "帮我画一个定制化的箱线图，数据是 df = pd.DataFrame({'group': np.repeat(['A','B','C'], 50), 'value': np.concatenate([np.random.randn(50)*0.5+1, np.random.randn(50)*0.8+2, np.random.randn(50)*1.2+3])})。要求：显示均值（用红色菱形）、显示异常值（小圆点）、palette 用 'husl'、去掉网格、标题'定制箱线图'、保存到 'custom_boxplot.png'、dpi 300。",
+      "expected_output": "生成包含 box_plotter() 函数的 Python 代码，实现均值、异常值、自定义调色板等全部定制功能",
+      "files": []
+    }
+  ]
+}
